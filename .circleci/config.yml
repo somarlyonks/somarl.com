@@ -6,8 +6,14 @@ jobs:
     steps:
       - checkout
       - run:
-          name: Install pnpm via Corepack
-          command: corepack install
+          name: Install pnpm
+          command: |
+            PNPM_VERSION="$(node -p "require('./package.json').packageManager.split('@').pop()")"
+            npm install --global --prefix "$HOME/.local" "pnpm@${PNPM_VERSION}"
+            export PATH="$HOME/.local/bin:$PATH"
+            echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$BASH_ENV"
+            # Keep the store at a fixed location so the cache steps below work.
+            pnpm config set --global store-dir "$HOME/.pnpm-store"
       - restore_cache:
           name: Restore pnpm Package Cache
           keys:
