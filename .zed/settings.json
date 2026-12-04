@@ -1,0 +1,41 @@
+// Zed project settings — converted from `.vscode/settings.json`
+// Docs: https://zed.dev/docs/reference/all-settings
+{
+  "tab_size": 4,
+  "languages": {
+    "YAML": {
+      "tab_size": 2
+    },
+    "JSON": {
+      "tab_size": 2
+    },
+    "JSONC": {
+      "tab_size": 2
+    },
+    "SCSS": {
+      "tab_size": 2
+    }
+  },
+  "file_scan_exclusions": [
+    "**/node_modules",
+    "**/coverage",
+    "**/tsconfig.tsbuildinfo",
+    "**/next-env.d.ts",
+    "**/*.log",
+    "**/.next",
+    "**/.husky",
+    "**/pnpm-lock.yaml",
+    "..."
+  ],
+  "lsp": {
+    "yaml-language-server": {
+      "settings": {
+        "yaml": {
+          "schemas": {
+            "https://www.schemastore.org/pull-request-labeler-5.json": ".github/labeler.yml"
+          }
+        }
+      }
+    }
+  }
+}
