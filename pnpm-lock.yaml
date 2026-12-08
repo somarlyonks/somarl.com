@@ -300,8 +300,8 @@ importers:
         specifier: workspace:*
         version: link:../icons
       '@zumer/snapdom':
-        specifier: 3.9.0
-        version: 3.9.0
+        specifier: 3.10.0
+        version: 3.10.0
       exifr:
         specifier: 7.1.3
         version: 7.1.3
@@ -1048,8 +1048,8 @@ packages:
     resolution: {integrity: sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==}
     deprecated: Potential CWE-502 - Update to 1.3.1 or higher
 
-  '@zumer/snapdom@3.9.0':
-    resolution: {integrity: sha512-HHYZUCNV2KZtfPtkKEPEE2/JA8XePMqUioDCNdEjntL4DGWtSDOAtX27O0SRx1oENaQpP90JXxgrNE5nxnY52Q==}
+  '@zumer/snapdom@3.10.0':
+    resolution: {integrity: sha512-0KvIZnoZk0xvfEtsanAn4n+6eQ5IQmsWnh/LR6oxWyYSDSgx3SBQ1QM55YM5jU0IHkI+hahZnDYE6wziyNETYw==}
 
   JSONStream@1.3.5:
     resolution: {integrity: sha512-E+iruNOY8VV9s4JEbe1aNEm6MiszPRr/UfcHMz0TQh1BXSxHK+ASV1R6W4HpjBhSeS+54PIsAMCBmwD06LLsqQ==}
@@ -3746,7 +3746,7 @@ snapshots:
 
   '@ungap/structured-clone@1.3.0': {}
 
-  '@zumer/snapdom@3.9.0': {}
+  '@zumer/snapdom@3.10.0': {}
 
   JSONStream@1.3.5:
     dependencies:
