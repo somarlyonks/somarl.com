@@ -331,8 +331,8 @@ importers:
         specifier: 7.10.0
         version: 7.10.0
       tinify:
-        specifier: 2.0.0
-        version: 2.0.0(supports-color@7.2.0)
+        specifier: 2.1.0
+        version: 2.1.0(supports-color@7.2.0)
 
   packages/www:
     dependencies:
@@ -2773,9 +2773,9 @@ packages:
   through@2.3.8:
     resolution: {integrity: sha512-w89qg7PI8wAdvX60bMDP+bFoD5Dvhm9oLheFp5O4a2QF0cSBGsBX4qZmadPMvVqlLJBBci+WqGGOAPvcDeNSVg==}
 
-  tinify@2.0.0:
-    resolution: {integrity: sha512-EGWC/RJfB/cdSLkMxez+1kyzTsRBHOLG7iGqN8voVSpQ9dGhybvipAbVLUeUXmCQxm5Paq6XupKXA8QSYI5VMg==}
-    engines: {node: '>= 14.0'}
+  tinify@2.1.0:
+    resolution: {integrity: sha512-fdcETBU4GHjqJiIlKWwoRTBrOVHdhVu5bs92Pizjm0Hdc9Jn8gQlXhDN/ZvfQ3OKv/6uKa53IhC3BklxOfy2rw==}
+    engines: {node: '>= 16.0'}
 
   tinyexec@1.0.2:
     resolution: {integrity: sha512-W/KYk+NFhkmsYpuHq5JykngiOCnxeVL8v8dFnqxSD8qEEdRfXk1SDM6JzNqcERbcGYj9tMrDQBYV9cjgnunFIg==}
@@ -6019,7 +6019,7 @@ snapshots:
 
   through@2.3.8: {}
 
-  tinify@2.0.0(supports-color@7.2.0):
+  tinify@2.1.0(supports-color@7.2.0):
     dependencies:
       https-proxy-agent: 7.0.6(supports-color@7.2.0)
       promise-nodeify: 3.0.1
