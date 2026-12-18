@@ -206,8 +206,8 @@ importers:
         specifier: 4.1.5
         version: 4.1.5
       sass:
-        specifier: 1.109.0
-        version: 1.109.0
+        specifier: 2.1.0
+        version: 2.1.0
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -2594,6 +2594,11 @@ packages:
 
   sass@1.109.0:
     resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
+    engines: {node: '>=20.19.0'}
+    hasBin: true
+
+  sass@2.1.0:
+    resolution: {integrity: sha512-H7D6hisn2FtUX4w4wWIuhphVdr9ApcPD6Cn1K6ts/leVtOSUtnT03ZcBGhTHTEy3F6nkF6hQiLWSyP5Slx1l1Q==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -5831,6 +5836,13 @@ snapshots:
       is-regex: 1.2.1
 
   sass@1.109.0:
+    dependencies:
+      chokidar: 5.0.0
+      immutable: 5.1.9
+      source-map-js: 1.2.4
+    optional: true
+
+  sass@2.1.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9
