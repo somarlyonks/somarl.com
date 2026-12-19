@@ -234,8 +234,8 @@ importers:
         specifier: 3.1.1
         version: 3.1.1(@types/react@19.2.7)(react@19.3.1)
       '@next/mdx':
-        specifier: 16.5.2
-        version: 16.5.2(@mdx-js/loader@3.1.1(supports-color@7.2.0))(@mdx-js/react@3.1.1(@types/react@19.2.7)(react@19.3.1))
+        specifier: 16.5.3
+        version: 16.5.3(@mdx-js/loader@3.1.1(supports-color@7.2.0))(@mdx-js/react@3.1.1(@types/react@19.2.7)(react@19.3.1))
       '@shikijs/rehype':
         specifier: 4.6.1
         version: 4.6.1
@@ -777,8 +777,8 @@ packages:
   '@next/env@16.5.3':
     resolution: {integrity: sha512-nbG6LWUHzmaOmclRdHMWDlSUXqnCcYGlnDjSWCWt5YeuKNsRec3GQaBuG6mdK1lDYPnGTm6eurl7qbI4rwadwA==}
 
-  '@next/mdx@16.5.2':
-    resolution: {integrity: sha512-YDrJpwtf0pDSjD0GQgtUJW/OkhtCnF0wcxYOEgcC69Afmf25IXpJrVTScNgsG8AvgIMaSNf8K5SuwBxNpbWsng==}
+  '@next/mdx@16.5.3':
+    resolution: {integrity: sha512-7jJmJsKDKh7h8GGpIE3Fi6MVOSG63qm7QWGNgEa+wNlF/I0jhkzdJ7fJQ3JClyx1+XICv8wbudFHwordl2RTYg==}
     peerDependencies:
       '@mdx-js/loader': '>=0.15.0'
       '@mdx-js/react': '>=0.15.0'
@@ -3546,7 +3546,7 @@ snapshots:
 
   '@next/env@16.5.3': {}
 
-  '@next/mdx@16.5.2(@mdx-js/loader@3.1.1(supports-color@7.2.0))(@mdx-js/react@3.1.1(@types/react@19.2.7)(react@19.3.1))':
+  '@next/mdx@16.5.3(@mdx-js/loader@3.1.1(supports-color@7.2.0))(@mdx-js/react@3.1.1(@types/react@19.2.7)(react@19.3.1))':
     dependencies:
       source-map: 0.7.6
     optionalDependencies:
