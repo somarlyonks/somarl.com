@@ -13,7 +13,7 @@
     },
     "dependencies": {
         "@ffmpeg/ffmpeg": "^0.12.15",
-        "@ffmpeg/util": "^0.12.2",
+        "@ffmpeg/util": "^0.13.0",
         "@resvg/resvg-wasm": "2.6.2",
         "@somarl.com/icons": "workspace:*",
         "@zumer/snapdom": "3.10.2",
